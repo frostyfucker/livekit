@@ -1,0 +1,8 @@
+{
+  "name": "LiveKit AI Avatar App Idea",
+  "description": "Engage in a real-time video conversation with an AI-powered avatar using LiveKit and Google Gemini. The application captures your voice, processes it for context, and generates intelligent, spoken responses from the AI, creating an interactive and dynamic video session.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
